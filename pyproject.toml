@@ -10,3 +10,8 @@ dependencies = [
     "ruff>=0.11.2",
     "twilio>=9.5.1",
 ]
+
+[dependency-groups]
+dev = [
+    "ty==1.0.0",
+]
