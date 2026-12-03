@@ -17,7 +17,7 @@ class TwilioDemo:
         account_sid = os.getenv("MS_TWILIO_ACCOUNT_SID")
         api_sid = os.getenv("MS_TWILIO_API_KEY_SID")
         api_secret = os.getenv("MS_TWILIO_SECRET")
-        self.service_sid = os.getenv("MS_TWILIO_DEFAULT_SERVICE_SID")
+        self.service_sid = os.environ["MS_TWILIO_DEFAULT_SERVICE_SID"]
         self.client = Client(api_sid, api_secret, account_sid)
         self.service = self.client.conversations.v1.services(self.service_sid)
 
